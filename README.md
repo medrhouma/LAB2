@@ -4,7 +4,7 @@ API REST complète pour gérer un catalogue de produits, utilisant FastAPI et Po
 
 ## 👤 Utilisateur
 
-- **Nom d'utilisateur PostgreSQL**: `medrhoumadoner`
+- **Nom d'utilisateur PostgreSQL**: `medrhouma`
 - **Base de données**: `product_catalog`
 - **Date de création**: 2025-10-15
 
@@ -23,13 +23,13 @@ API REST complète pour gérer un catalogue de produits, utilisant FastAPI et Po
 psql -U postgres
 
 -- Créer l'utilisateur
-CREATE USER medrhoumadoner WITH PASSWORD 'votre_mot_de_passe';
+CREATE USERuser WITH PASSWORD 'votre_mot_de_passe';
 
 -- Créer la base de données
-CREATE DATABASE product_catalog OWNER medrhoumadoner;
+CREATE DATABASE product_catalog OWNER user;
 
 -- Donner les privilèges
-GRANT ALL PRIVILEGES ON DATABASE product_catalog TO medrhoumadoner;
+GRANT ALL PRIVILEGES ON DATABASE product_catalog TO user;
 ```
 
 ### 3. Installation des dépendances
@@ -50,7 +50,7 @@ pip install -r requirements.txt
 Créez le fichier `.env` :
 
 ```env
-DATABASE_URL=postgresql://medrhoumadoner:votre_mot_de_passe@localhost:5432/product_catalog
+DATABASE_URL=postgresql://user:votre_mot_de_passe@localhost:5432/product_catalog
 ```
 
 ### 5. Initialisation de la base de données
@@ -80,14 +80,14 @@ python mcp_server.py
 
 ## 🔌 Configuration Claude Desktop
 
-Fichier: `C:\Users\mohamed\AppData\Roaming\Claude\claude_desktop_config.json`
+
 
 ```json
 {
     "mcpServers": {
         "product-catalog": {
-            "command": "C:\\Users\\mohamed\\Desktop\\product-catalog-lab\\venv\\Scripts\\python.exe",
-            "args": ["C:\\Users\\mohamed\\Desktop\\product-catalog-lab\\mcp_server.py"]
+            "command": "ton path\\venv\\Scripts\\python.exe",
+            "args": ["ton path\\mcp_server.py"]
         }
     }
 }
@@ -179,5 +179,4 @@ MIT
 
 ## 👨‍💻 Auteur
 
-Mohamed (medrhoumadoner)
-Date: 2025-10-15
+Mohamed (medrhouma)
